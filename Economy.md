@@ -16,7 +16,7 @@ Money is vital for playing on the server, as it allows you to [[claim land|Claim
 
 ### How to make money
 
-- Sell items to the [[server shop||Server shop]]
+- Sell items to the [[server shop||Server shop-]]
 - Claim [[bounties|Bounties]] of other players
 - Collect taxes from your Land's members (see [[Claiming]])
 
