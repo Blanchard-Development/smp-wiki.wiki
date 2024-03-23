@@ -3,3 +3,8 @@
 </p>
 
 - **[[Home]]**
+- **[[Discord linking]]**
+- **[[Proximity chat]]**
+- **[[Economy]]**
+- **[[Claiming]]**
+- **[[Bounties]]**
