@@ -7,7 +7,7 @@
 5. You'll receive a confirmation message from the Discord bot
 6. Congratulations, you've linked your accounts!
 
-**Got any questions/issues?** Hit us up in [the Discord](https://blanchard.gg/discord)!
+❓ **Got any questions/issues?** Hit us up in [the Discord](https://blanchard.gg/discord)!
 
 ## How chatting works
 - Whenever you send a message in `#smp-chat`, it'll also be sent in the Minecraft chat
