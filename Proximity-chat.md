@@ -7,7 +7,7 @@ This page will help you install proximity chat ([Simple Voice Chat](https://modr
    2. [Quilt](https://quiltmc.org/en/install)
    3. [Forge](https://files.minecraftforge.net/net/minecraftforge/forge)
    4. [NeoForge](https://neoforged.net)
-2. Launch the mod loader instance and then close it again (to generate it's files)
+2. Launch the mod loader instance and then close it (to generate it's files)
 3. Download Simple Voice Chat for 1.20+
    1. [Fabric](https://modrinth.com/plugin/simple-voice-chat/versions?l=fabric)
    2. [Quilt](https://modrinth.com/plugin/simple-voice-chat/versions?l=quilt)
