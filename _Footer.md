@@ -1,3 +1,4 @@
+[Website]: https://blanchard.gg
 [Map]: https://map.blanchard.gg
 
 [discordImg]: https://img.shields.io/discord/1070565606203600996.svg?logo=discord&label=Discord&colorB=7289DA
@@ -9,6 +10,6 @@
 > © 2024 **[Tyler Blanchard](https://blanchard.gg)**  
 > Thanks for being such an awesome community :)
 >
-> **[Map]**
+> **[Website]** | **[Map]**
 > 
 > [![discordImg]][discord] [![issuesImg]][issues]
